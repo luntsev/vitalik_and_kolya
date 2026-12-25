@@ -9,3 +9,5 @@ import os
 import
 
 print("hello")
+
+# POST-5 первая корректировка
