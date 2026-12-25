@@ -9,3 +9,5 @@ import os
 import
 
 print("hello")
+
+# корректировка файла в ветке ПОСТ-5-2
